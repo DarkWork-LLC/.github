@@ -15,10 +15,11 @@ Dark Work, LLC creates practical, lightweight software for the web and the open-
 
 - Website: [darkwork.io](http://darkwork.io)
 - Support: [support@darkwork.io](mailto:support@darkwork.io)
-
+- 
 ## Contributions
 
-[![Dark Work, LLC contribution heatmap](https://ghchart.rshah.org/409ba5/DarkWork-LLC)](https://github.com/DarkWork-LLC)
+[![GitHub contribution heatmap](https://ghchart.rshah.org/409ba5/YOUR_GITHUB_USERNAME)](https://github.com/YOUR_GITHUB_USERNAME)
+
 
 > A true pinnacle of society.
 
