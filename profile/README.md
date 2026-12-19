@@ -19,3 +19,11 @@ Dark Work, LLC creates practical, lightweight software for the web and the open-
 > A true pinnacle of society.
 
 
+Created and Maintained by support@darkwork.io
+Public Address to Receive
+LTC ltc1qcx3xsrpxqm7q7gpkxhxhtaeqgdqpmq0jdrw7vh
+SOL 4sAaizpXmFS4yedakv7mLN1Z2myGh2CWnes3YJBhF1Hb
+XLM GCVYEJ7GC7LZZ2EBZL5DXWCLTZPTXX7YEUXLS36YGE6BA37R5BHRI2XG
+BTC bc1qfv69rux98r7u3sr786j2qpsenmkskvkf58ynkk
+ETH 0xD1A6b95958dE597c2D9478A3b4212adF0789BF81
+
